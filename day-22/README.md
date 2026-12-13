@@ -15,12 +15,12 @@ Complete this separate page for Assignment 1. Choose fictional content different
 
 ## My explanation
 
-- Fictional activity and intended visitor: TODO
-- What `index.html` contributes: TODO
-- What `style.css` contributes: TODO
-- Element and CSS rule I inspected in DevTools: TODO
-- One responsive choice, where it is in my code, and why it helps: TODO
-- Any repair, retest, or unfinished part: TODO
+- Fictional activity and intended visitor: Child trip to zoo
+- What `index.html` contributes: front end disp
+- What `style.css` contributes: styling of elements
+- Element and CSS rule I inspected in DevTools: headgit
+- One responsive choice, where it is in my code, and why it helps: line 10; for phones
+- Any repair, retest, or unfinished part: no habla
 
 ## How I opened the page
 

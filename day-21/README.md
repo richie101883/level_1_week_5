@@ -14,19 +14,28 @@ Complete this task for Assignment 1. Keep this folder inside the same public Wee
 ## My evidence
 
 - Fictional activity: TODO
+
   - Purple is my favorite color!
 - Command I ran from the repository root: TODO
+
   - node hello.js
 - First observed output: TODO
+
   - Purple is my favorite color!
 - Changed observed output: TODO
+
   - Blue is my favorite color!
 - What saving does: TODO
-- What a local commit records: TODO
-  - Notes on changes -m
+
+  records my changes
+- What a local commit records: 
+
+  - My Notes on changes -m
 - Why I push after committing: TODO
-  - update
+
+  - update rep on git
 - How I checked that GitHub has my final version: TODO
+
   - go to github page
 
 Replace all TODOs with truthful observations. Submit only the repository root URL to the two Moodle assignments when all required work is ready; this folder is not a separate upload.

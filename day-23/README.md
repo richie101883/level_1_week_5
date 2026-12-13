@@ -1,4 +1,3 @@
-
 # Day 23: A two-message interaction
 
 Complete this separate page for Assignment 1. Use your own fictional activity and two useful messages.
@@ -17,8 +16,8 @@ Complete this separate page for Assignment 1. Use your own fictional activity an
 
 ## My explanation
 
-- Fictional activity and why these two messages help a visitor: TODO
-- My button ID and paragraph ID: TODO
+- Fictional activity and why these two messages help a visitor: Zoo is activity; what to bring
+- My button ID and paragraph ID: activity message
 - My Boolean variable and what each value means: TODO
 - My function name and the parameter it receives: TODO
 - Trace one activation from event to returned message to visible result: TODO

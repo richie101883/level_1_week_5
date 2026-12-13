@@ -2,4 +2,9 @@
 /* Check the result around 320px and 1280px wide. */
 body {
   font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  
 }
