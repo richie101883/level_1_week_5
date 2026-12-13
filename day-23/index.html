@@ -1,25 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TODO: Fictional activity interaction</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- TODO: Link script.js with defer. -->
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <main>
-      <!-- TODO: Add a heading, introduction, native button, and message paragraph. -->
-    <h1>Welcome to Day 23 Page</h1>
-  
-    <p>This would explain what this page is about.</p>
-  
-    <button type="button" id="btn1">Click for JS Virus</button>
-  
-  <p id="message">Hello Moto.</p>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Going to the Zoo</title>
 
-  <p id="activity" aria-live="polite">Activities are Great.</p>
-    </main>
-  </body>
+  <!-- Connect to the CSS file -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <h1 id="main-title">Going to the Zoo</h1>
+    <p>Welcome to our exciting trip to the zoo!</p>
+  </header>
+
+  <main>
+    <!-- TODO: Add at least two sections with h2 headings and useful content. -->
+     <h2>Our Zoo Adventure</h2>
+     <p class="normal-text">This is the main content area for our zoo trip page.</p>
+     <h2>What to Bring</h2>
+     <p class="normal-text">Here are some essentials you should consider packing for your zoo visit.</p>
+    <button type="button" id="main-cta">Click Me</button>
+  </main>
+
+  <section>
+    <p>More zoo info</p>
+    <p id="activity-message" aria-live="polite">Reading circle: a beginner-friendly activity.</p>
+
+    <button type="button" id="details-button">Show details</button>
+  </section>
+
+  <footer>
+    Infomational purposes about the Zoo. All rights reserved.;
+  </footer>
+
+  <!-- Connecting JavaScript -->
+  <src="./script.js" defer></script>
+</body>
 </html>

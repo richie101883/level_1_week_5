@@ -18,12 +18,14 @@ Complete this separate page for Assignment 1. Use your own fictional activity an
 
 - Fictional activity and why these two messages help a visitor: Zoo is activity; what to bring
 - My button ID and paragraph ID: activity message
-- My Boolean variable and what each value means: TODO
-- My function name and the parameter it receives: TODO
-- Trace one activation from event to returned message to visible result: TODO
-- What `defer` helps with in this page: TODO
-- Any repair, retest, or unfinished part: TODO
+- My Boolean variable and what each value means: if/else reading circle meets... or reding circle: a begin....
+- My function name and the parameter it receives`getMessAGEisDetailed`
+- Trace one activation from event to returned message to visible result: LINE 46 IN js
+- What `defer` helps with in this page: run script at the end
+- Any repair, retest, or unfinished part: getMessage function/assignment of button function
 
 ## How I opened the page
 
 TODO: Explain the local file route or the Codespaces preview command/path you actually used, without credentials or private preview links.
+
+rcsco@Tiptop UCRT64 ~/Documents/VS Code/Level_1_Week_5/day-23 Open local dir and double click HTML file.  Added liveServer ext which allows "go live" click on bottom R to directly view HTML in browser.

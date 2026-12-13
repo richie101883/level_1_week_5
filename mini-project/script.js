@@ -1,8 +1,17 @@
-// Incomplete Assignment 2 starter. Open the HTML page in a browser to test.
-// TODO: Select your button and message paragraph.
-// TODO: Declare a Boolean whose initial value matches the visible summary.
-// TODO: Define a named function with a Boolean parameter that returns
-// either your summary or your preparation-details string.
-// TODO: Register one click listener. Change the Boolean, call your function,
-// and set the paragraph's textContent to the returned string.
-// Test: initial summary, first activation details, second activation summary.
+const toggleButton = document.querySelector("#toggle-details");
+const messageParagraph = document.querySelector("#event-message");
+
+let detailsSelected = false;
+
+function getMessage(showDetails) {
+  if (showDetails) {
+    return "Bring a warm jacket, a flashlight with a red cover, and a folding chair. Arrive by 6:45 p.m. and park in the north lot.";
+  } else {
+    return "Join us for a relaxed beginner's evening of stargazing. Select the button to see how to prepare.";
+  }
+}
+
+toggleButton.addEventListener("click", function () {
+  detailsSelected = !detailsSelected;
+  messageParagraph.textContent = getMessage(detailsSelected);
+});

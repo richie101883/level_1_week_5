@@ -2,4 +2,5 @@
 /* Check the result around 320px and 1280px wide. */
 body {
   font-family: Arial, sans-serif;
+  width: 320px;
 }
